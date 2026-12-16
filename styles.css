@@ -49,6 +49,13 @@ h1 {
   font-size: clamp(1.1rem, 2vw, 1.35rem);
 }
 
+.intro-copy {
+  max-width: 42rem;
+  margin: 14px 0 0;
+  color: #adb2be;
+  line-height: 1.6;
+}
+
 .gallery {
   columns: 3 260px;
   column-gap: 16px;
