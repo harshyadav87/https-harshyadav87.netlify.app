@@ -1,0 +1,123 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090b10;
+  color: #f7f8fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(54, 93, 255, 0.14), transparent 34rem),
+    #090b10;
+}
+
+main {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 72px 0 96px;
+}
+
+.intro {
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #8fa4ff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 7vw, 5.5rem);
+  line-height: 0.96;
+  letter-spacing: -0.055em;
+}
+
+.subtitle {
+  margin: 14px 0 0;
+  color: #adb2be;
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+}
+
+.gallery {
+  columns: 3 260px;
+  column-gap: 16px;
+}
+
+.gallery figure {
+  break-inside: avoid;
+  margin: 0 0 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  background: #151820;
+  cursor: zoom-in;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 300ms ease, opacity 300ms ease;
+}
+
+.gallery figure:hover img {
+  transform: scale(1.015);
+}
+
+dialog {
+  width: min(92vw, 980px);
+  max-height: 92vh;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: #090b10;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.86);
+  backdrop-filter: blur(8px);
+}
+
+dialog img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(92vh - 58px);
+  margin: 0 auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.close {
+  display: block;
+  margin: 0 0 8px auto;
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 13px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 620px) {
+  main {
+    width: min(100% - 20px, 1180px);
+    padding: 44px 0 64px;
+  }
+
+  .gallery {
+    columns: 1;
+  }
+}
