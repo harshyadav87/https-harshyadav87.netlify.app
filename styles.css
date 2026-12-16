@@ -23,6 +23,34 @@ main {
   padding: 72px 0 96px;
 }
 
+.language-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 36px;
+}
+
+.language-switcher a {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: #c4c9d5;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.language-switcher a:hover,
+.language-switcher a:focus-visible,
+.language-switcher a[aria-current="page"] {
+  border-color: #8fa4ff;
+  color: #fff;
+}
+
+.language-switcher a:focus-visible {
+  outline: 2px solid #8fa4ff;
+  outline-offset: 3px;
+}
+
 .intro {
   margin-bottom: 32px;
 }
